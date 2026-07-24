@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>
+            <i class="fa-solid fa-keyboard"></i>
+            Typing Speed Test
+        </h1>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+            Dark Mode
+        </button>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTAINER ================= -->
+
+    <div class="container">
+
+        <!-- Difficulty & Timer -->
+
+        <div class="top-panel">
+
+            <div class="box">
+
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+
+                    <option value="easy">Easy</option>
+
+                    <option value="medium">Medium</option>
+
+                    <option value="hard">Hard</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="box">
+
+                <label>Time Left</label>
+
+                <h2 id="timer">60</h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- Progress Bar -->
+
+        <div class="progress">
+
+            <div class="progress-bar" id="progressBar"></div>
+
+        </div>
+
+
+        <!-- Typing Paragraph -->
+
+        <div class="paragraph-box">
+
+            <p id="paragraph">
+
+                Click Start to begin the Typing Speed Test.
+
+            </p>
+
+        </div>
+
+
+        <!-- Typing Area -->
+
+        <textarea
+            id="inputField"
+            placeholder="Start typing here..."
+            autocomplete="off"
+            spellcheck="false"
+            disabled></textarea>
+
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="card">
+
+                <h3>WPM</h3>
+
+                <p id="wpm">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Accuracy</h3>
+
+                <p id="accuracy">100%</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Mistakes</h3>
+
+                <p id="mistakes">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Correct</h3>
+
+                <p id="correct">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Characters</h3>
+
+                <p id="characters">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Best WPM</h3>
+
+                <p id="bestScore">0</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button id="startBtn">
+
+                <i class="fa-solid fa-play"></i>
+
+                Start
+
+            </button>
+
+            <button id="restartBtn">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Restart
+
+            </button>
+
+        </div>
+
+
+        <!-- Result Popup -->
+
+        <div class="result-popup" id="resultPopup">
+
+            <div class="popup-content">
+
+                <h2>
+                    🎉 Test Completed
+                </h2>
+
+                <h3 id="emoji">
+
+                    😃
+
+                </h3>
+
+                <p>
+
+                    Words Per Minute:
+                    <span id="finalWPM">0</span>
+
+                </p>
+
+                <p>
+
+                    Accuracy:
+                    <span id="finalAccuracy">100%</span>
+
+                </p>
+
+                <p>
+
+                    Mistakes:
+                    <span id="finalMistakes">0</span>
+
+                </p>
+
+                <button id="closePopup">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Typing History -->
+
+        <div class="history">
+
+            <h2>
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                Typing History
+
+            </h2>
+
+            <ul id="historyList">
+
+                <li>No history available.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Typing Speed Test |
+            Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+
+    <!-- Optional Sound Effects -->
+
+    <audio id="correctSound" src="correct.mp3"></audio>
+
+    <audio id="wrongSound" src="wrong.mp3"></audio>
+
+    <audio id="finishSound" src="finish.mp3"></audio>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
